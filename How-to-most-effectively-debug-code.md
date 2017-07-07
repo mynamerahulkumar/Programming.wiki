@@ -1,3 +1,6 @@
+**REMEMBER**
+Classics on software development like The Pragmatic Programmer and Code Complete basically argue for the same approach: **every error is an opportunity to learn**, almost always about yourself (because only beginners blame the compiler/computer first). 
+
 1.Determine if there really is a bug. A bug is ALWAYS a difference between system behavior and requirements; the tester ought to be able to articulate expected and actual behavior. If he is unable to provide support for the expected behavior, there is no requirement and there is no bug-- just someone's opinion. Send it back.
 
 2.Consider the possibility that the expected behavior is wrong. This could be due to a misinterpretation of the requirement. It could also be due to a defect in the requirement itself (a delta between a detailed requirement and a business requirement). You can send these back too.
